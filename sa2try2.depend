@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1775081047 source:c:\users\denisa\onedrive\desktop\sa2\sa2try2\main.cpp
+	<iostream>
+	<vector>
+	<chrono>
+	<random>
+	<fstream>
+	<iomanip>
+	<string>
+
